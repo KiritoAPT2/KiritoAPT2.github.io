@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kuromusic",
+      "sha256_cert_fingerprints": [
+        "81:E3:7E:B8:2C:67:7E:B1:84:A6:64:79:97:40:B4:8A:D0:B3:6E:B8:DF:DC:7C:88:D0:D7:33:61:96:43:ED:D7"
+      ]
+    }
+  }
+]
